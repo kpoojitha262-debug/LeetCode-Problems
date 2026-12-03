@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0100-same-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0100-same-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2076-process-restricted-friend-requests) |
 ## Design
 |  |
@@ -181,4 +184,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
