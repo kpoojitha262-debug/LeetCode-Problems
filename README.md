@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -194,4 +196,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
