@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [2256-minimum-average-difference](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3364-minimum-positive-sum-subarray) |
 ## Tree
 |  |
