@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
 | [1021-remove-outermost-parentheses](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
 | [1357-apply-discount-every-n-orders](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/2256-minimum-average-difference) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0005-longest-palindromic-substring) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
