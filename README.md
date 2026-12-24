@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
@@ -273,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
