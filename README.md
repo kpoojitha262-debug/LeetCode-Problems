@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0100-same-tree) |
+| [0672-bulb-switcher-ii](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1267-count-servers-that-communicate) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0066-plus-one) |
 | [0319-bulb-switcher](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/1201-ugly-number-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Greedy
@@ -249,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/0672-bulb-switcher-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/kpoojitha262-debug/LeetCode-Problems/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Eulerian Circuit
 |  |
